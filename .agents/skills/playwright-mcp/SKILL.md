@@ -13,7 +13,7 @@ Use configured `playwright` MCP server against local React storefront. Prefer ac
 - Confirm `playwright` MCP tools available. Missing tools after config change -> restart Codex host.
 - Use loopback HTTP only: `http://127.0.0.1:5173`. Never use `file://`.
 - Check `http://127.0.0.1:3001/health` before starting app.
-- Reuse existing app server when healthy. Otherwise run `npm run dev`; track process and stop only process started for current task.
+- Reuse existing app server when healthy. Otherwise run `npm run dev`; track any process started for the task and leave it running until the user closes it or explicitly instructs shutdown.
 - Avoid `npm run reset` unless user explicitly authorizes destructive reset.
 
 State-changing QA needing isolation -> set `SHOP_DB_PATH` to `apps/e2e/.data/mcp-shop.db` before `npm run dev`. Read-only QA -> normal seeded dev server acceptable.
@@ -28,7 +28,7 @@ State-changing QA needing isolation -> set `SHOP_DB_PATH` to `apps/e2e/.data/mcp
 6. Inspect `browser_console_messages` and `browser_network_requests` when behavior fails.
 7. Use `browser_take_screenshot` only for layout, styling, clipping, or visual evidence.
 8. Verify outcome from user-visible state plus URL, console, and relevant requests.
-9. Close browser context. Stop app server only when started in current task.
+9. Close browser context. Leave the app server running; stop it only when the user closes it or explicitly instructs shutdown.
 
 ## Project facts
 
