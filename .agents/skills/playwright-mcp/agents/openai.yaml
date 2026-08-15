@@ -1,0 +1,11 @@
+interface:
+  display_name: 'Playwright MCP'
+  short_description: 'Use Playwright MCP for storefront browser QA'
+  default_prompt: 'Use $playwright-mcp to verify the local storefront flow in a browser.'
+
+dependencies:
+  tools:
+    - type: 'mcp'
+      value: 'playwright'
+      description: 'Project-scoped Playwright browser automation server'
+      transport: 'stdio'
