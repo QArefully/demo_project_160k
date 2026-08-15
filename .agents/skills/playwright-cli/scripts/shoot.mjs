@@ -59,7 +59,7 @@ const viewports = opts.viewports.split(',').map((v) => {
 const overflowProbe =
   '() => ({ scrollW: document.documentElement.scrollWidth, clientW: document.documentElement.clientWidth })';
 
-console.log(`# browser-qa: ${url}`);
+console.log(`# playwright-cli: ${url}`);
 cli(opts.session, ['open']);
 try {
   cli(opts.session, ['goto', url]);

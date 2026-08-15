@@ -21,6 +21,7 @@
     "format": "prettier --check .",
     "format:fix": "prettier --write .",
     "check:localisation": "node scripts/check-localisation.mjs",
+    "skills": "node scripts/list-skills.mjs",
     "verify": "npm run format && npm run check:localisation && npm run typecheck && npm run lint && npm test && npm run build --workspaces --if-present"
   },
   "engines": {

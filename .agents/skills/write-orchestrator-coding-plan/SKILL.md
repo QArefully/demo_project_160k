@@ -215,7 +215,7 @@ Reviewer report rules:
 
 ## Test and Review Protocol
 
-Every scheduled command is a repository script or focused test runner producing pass/fail without human or agent judgment. No browser-driving command, screenshot capture, dev-server click-through, or `browser-qa` invocation enters any test duty, verification, gate, or review policy. Reviewer likewise inspects code plus automated evidence only.
+Every scheduled command is a repository script or focused test runner producing pass/fail without human or agent judgment. No browser-driving command, screenshot capture, dev-server click-through, or `playwright-cli` invocation enters any test duty, verification, gate, or review policy. Reviewer likewise inspects code plus automated evidence only.
 
 Assign each test command to one packet or gate. Orchestrator maintains verification ledger across subagent sessions:
 

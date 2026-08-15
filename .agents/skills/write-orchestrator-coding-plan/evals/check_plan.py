@@ -96,7 +96,7 @@ def has_review_graph(text: str) -> bool:
 
 
 BROWSER_TERMS = (
-    "browser-qa",
+    "playwright-cli",
     "browser",
     "screenshot",
     "playwright",

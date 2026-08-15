@@ -1,20 +1,12 @@
 ---
-name: browser-qa
+name: playwright-cli
 description: >-
-  Drive a real headless Chromium from the shell via the global `playwright-cli` to do
-  browser QA on this repo's web app — capture PNG screenshots to disk, measure horizontal
-  overflow at 1080p, click through customer journeys, and read console errors
-  and network requests. Use this whenever you need to see, screenshot, or verify the
-  running storefront (apps/web on http://127.0.0.1:5173) in an actual browser: visual
-  checks, "take a screenshot of X", reproducing a UI bug,
-  confirming a fix renders, or capturing evidence for a review gate. Prefer this over the
-  MCP internal browser pane whenever a screenshot must be saved to a file, compared, or
-  attached — the pane renders inline only and needs a manual "Open" click per navigation,
-  while this writes real files with no gate. Do NOT use the user's Chrome; this is a
-  separate, isolated headless browser.
+  Drive isolated headless Chromium via `playwright-cli` for browser QA of this repo's web
+  app. Use for screenshots, visual checks, UI journeys, console or network inspection,
+  overflow checks, and verifying rendered fixes against the local storefront.
 ---
 
-# browser-qa
+# playwright-cli
 
 `playwright-cli` (the global `@playwright/cli`) drives an isolated headless Chromium
 through plain shell commands. It writes screenshots straight to disk and needs no
@@ -78,7 +70,7 @@ summary, and exits non-zero on overflow (so it doubles as a layout gate).
 
 ```bash
 # run from the scratchpad dir
-node <repo>/.claude/skills/browser-qa/scripts/shoot.mjs \
+node <repo>/.agents/skills/playwright-cli/scripts/shoot.mjs \
   --route /custom-blend --out ./shots
 ```
 
