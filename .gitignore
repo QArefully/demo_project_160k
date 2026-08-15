@@ -8,5 +8,6 @@ dist/
 *.tsbuildinfo
 .env
 .env.local
+.claude/settings.local.json
 nul
 __pycache__/
