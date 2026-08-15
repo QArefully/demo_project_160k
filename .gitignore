@@ -1,0 +1,12 @@
+data/
+!apps/web/src/data/
+!apps/web/src/data/productImageSets.ts
+node_modules/
+dist/
+*.db
+*.db-journal
+*.tsbuildinfo
+.env
+.env.local
+nul
+__pycache__/
