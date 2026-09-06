@@ -20,6 +20,7 @@ export default defineConfig({
   use: {
     baseURL: externalBaseUrl ?? 'http://127.0.0.1:5173',
     browserName: 'chromium',
+    headless: false,
     viewport: { width: 1920, height: 1080 },
     locale: 'en-GB',
     timezoneId: 'Europe/London',
