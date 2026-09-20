@@ -11,9 +11,9 @@ dist/
 .claude/settings.local.json
 nul
 __pycache__/
-apps/e2e/playwright-report/*
-!apps/e2e/playwright-report/.gitkeep
-apps/e2e/test-results/*
-!apps/e2e/test-results/.gitkeep
-apps/e2e/.data/
+e2e/playwright-report/*
+!e2e/playwright-report/.gitkeep
+e2e/test-results/*
+!e2e/test-results/.gitkeep
+e2e/.data/
 .playwright-mcp/

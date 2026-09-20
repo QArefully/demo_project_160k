@@ -6,14 +6,14 @@ argument-hint: failed spec, error output, or artifact path
 
 # Analyse E2E Test Failures
 
-Analyse Playwright failures in `apps/e2e`. Report a category. Do **not** edit files, fix tests, or change product code.
+Analyse Playwright failures in `e2e`. Report a category. Do **not** edit files, fix tests, or change product code.
 
 Also load [playwright-mcp](../playwright-mcp/SKILL.md) before any MCP replay. Load [finding-locators](../finding-locators/SKILL.md) only when judging locator quality — still do not persist locator changes.
 
 ## Hard rules
 
 - Read-only: no patches, no new files, no format/lint writes, no `npm run reset`.
-- Work from repo root. Node 22. E2E uses one worker and isolated SQLite under `apps/e2e/.data/`.
+- Work from repo root. Node 22. E2E uses one worker and isolated SQLite under `e2e/.data/`.
 - Do not stomp the dev DB. Prefer `npm run test:e2e -- <spec>` so Playwright starts its own `SHOP_DB_PATH`.
 - Never claim a category without evidence from the test, artifacts, re-run, and (when needed) source.
 
@@ -23,7 +23,7 @@ Accept any mix of:
 
 - pasted Playwright error / stack / timeout
 - spec file, test title, or command (`cart.spec.ts`, `tests/checkout.spec.ts:42`)
-- artifact paths: `apps/e2e/test-results/`, `apps/e2e/playwright-report/`
+- artifact paths: `e2e/test-results/`, `e2e/playwright-report/`
 - screenshots, videos, traces, stdout
 
 If the user gave neither a failing test identity nor an error, ask for one of: spec path, test title, or log/artifact. Do not invent a failure.
@@ -45,7 +45,7 @@ Read those artifacts when they exist. Screenshot/trace are evidence, not a verdi
 
 ### 2. Locate the test
 
-Search only under `apps/e2e/`. 
+Search only under `e2e/`. 
 
 Open the spec, the Page Object actions it uses, and fixtures/seeded identities. Note the journey, locators, waits, and assertions.
 
@@ -75,7 +75,7 @@ Category will be **Test issue** (flaky) unless MCP replay proves a product race 
 1. Re-run the same spec path **once more**. Second fail after a pass still counts as flake.
 2. Replay the test journey with Playwright MCP against the storefront (`http://127.0.0.1:5173`). Follow [playwright-mcp](../playwright-mcp/SKILL.md):
    - health-check API first; reuse a healthy server
-   - state-changing replay -> isolate with `SHOP_DB_PATH` to `apps/e2e/.data/mcp-shop.db` if you must start a server
+   - state-changing replay -> isolate with `SHOP_DB_PATH` to `e2e/.data/mcp-shop.db` if you must start a server
    - snapshot before/after interactions; semantic targets only
    - on failure inspect console and network
 3. Look for flake signals: timing without wait, animation, overlay, parallel shared seed data, locale/copy, hover-only UI, network order, strict-mode locator matching 0 or N nodes.
@@ -88,7 +88,7 @@ Do not convert the MCP session into a new test.
 
 Analyse test **and** product code. Stay read-only.
 
-**Test side** (`apps/e2e`): outdated locator, wrong role/name, assertion vs current copy, wrong seeded user/country, missing wait, shared DB coupling, journey no longer matches UI.
+**Test side** (`e2e`): outdated locator, wrong role/name, assertion vs current copy, wrong seeded user/country, missing wait, shared DB coupling, journey no longer matches UI.
 
 **Product side** (only as needed): `apps/web` route/UI, `apps/api` handler/service, `packages/contracts`, `packages/localisation` catalogs. Prefer contracts + localisation over guessing copy.
 
@@ -127,7 +127,7 @@ Minimal. No fix. No patch. No extra sections.
 
 ## Done when
 
-- Failure mapped to a spec in `apps/e2e`, or **Other** because it could not be mapped
+- Failure mapped to a spec in `e2e`, or **Other** because it could not be mapped
 - Failed test re-run (or blocked, explained)
 - Flake cases: at least one extra run, MCP replay attempted or skip reason given
 - Persistent cases: test + relevant product code read

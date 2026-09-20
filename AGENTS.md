@@ -4,14 +4,14 @@ Local wholesale ordering demo (storefront + trade workflows + admin). Payments, 
 
 Product overview, demo accounts, promo codes, and test cards: [README.md](README.md).
 Browser QA / Playwright MCP workflow: [.agents/skills/playwright-mcp/SKILL.md](.agents/skills/playwright-mcp/SKILL.md).
-E2E conventions: [apps/e2e/README.md](apps/e2e/README.md).
+E2E conventions: [e2e/README.md](e2e/README.md).
 
 ## Stack and layout
 
 - Node **22** only (`engines`: `>=22 <23`). npm workspaces.
 - `apps/api` - Fastify + SQLite (`better-sqlite3`), owns persistence and business logic.
 - `apps/web` - React + Vite storefront/admin; talks HTTP only.
-- `apps/e2e` - Playwright; isolated DB under `apps/e2e/.data/`.
+- `e2e` - Playwright; isolated DB under `e2e/.data/`.
 - `packages/contracts` - TypeBox request/response schemas and public error codes (shared).
 - `packages/catalog` - canonical products, variants, bundles.
 - `packages/localisation` - country profiles, message catalogs, formatters.
@@ -67,7 +67,7 @@ Do **not** run `npm run reset` unless the user explicitly authorizes destructive
 | Web fetch client | [apps/web/src/api/client.ts](apps/web/src/api/client.ts) |
 | Localisation provider | [apps/web/src/i18n/LocaleContext.tsx](apps/web/src/i18n/LocaleContext.tsx) |
 | API integration harness | [apps/api/test/support/](apps/api/test/support/) |
-| E2E page object | [apps/e2e/pages/](apps/e2e/pages/) |
+| E2E page object | [e2e/pages/](e2e/pages/) |
 
 ## Localisation (blocking)
 
@@ -84,7 +84,7 @@ User-facing copy must not be hard-coded at UI/API error boundaries. `npm run che
 - **API unit:** `node:test` via `tsx --test`, colocated `*.test.ts` under `apps/api/src/**`.
 - **API integration:** `apps/api/test/**` with isolated seeded DBs (see `test/support`).
 - **Web unit:** Vitest; integration config is separate (`vitest.integration.config.ts`).
-- **E2E:** one worker, shared seeded SQLite; Page Objects + semantic locators; prefer seeded identities for read-only flows. Details: [apps/e2e/README.md](apps/e2e/README.md).
+- **E2E:** one worker, shared seeded SQLite; Page Objects + semantic locators; prefer seeded identities for read-only flows. Details: [e2e/README.md](e2e/README.md).
 - After substantive edits: run the narrowest relevant test, then `npm run typecheck` (and `check:localisation` if copy/errors/UI strings changed). Use `npm run smoke` or `verify` before claiming done on cross-cutting work.
 
 ## Agent / skill wiring
