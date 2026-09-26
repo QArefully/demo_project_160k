@@ -12,13 +12,13 @@ Goal: semantic locator matching intended rendered element exactly once.
 Search existing locators before browser discovery:
 
 ```powershell
-rg -n "<route|heading|control text>" apps/e2e/pages apps/e2e/tests
+rg -n "<route|heading|control text>" e2e/pages e2e/tests
 ```
 
 Search order:
 
-1. `apps/e2e/pages`
-2. `apps/e2e/tests`
+1. `e2e/pages`
+2. `e2e/tests`
 
 Matching Page Object locator -> reuse it. Broad matching locator -> scope it in Page Object.
 

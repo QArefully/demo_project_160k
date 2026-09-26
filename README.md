@@ -99,7 +99,7 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-The E2E command starts its own app instance and uses `apps/e2e/.data/shop.db`, leaving the normal development database untouched.
+The E2E command starts its own app instance and uses `e2e/.data/shop.db`, leaving the normal development database untouched.
 
 ## Project layout
 
@@ -107,7 +107,7 @@ The E2E command starts its own app instance and uses `apps/e2e/.data/shop.db`, l
 apps/
   api/            Fastify API, SQLite persistence, and workflows
   web/            React and Vite storefront
-  e2e/            Playwright browser tests
+e2e/              Playwright browser tests
 packages/
   catalog/        Canonical products, variants, and bundles
   contracts/      Shared request and response schemas

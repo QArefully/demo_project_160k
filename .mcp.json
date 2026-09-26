@@ -10,7 +10,7 @@
         "--console-level",
         "warning",
         "--output-dir",
-        "apps/e2e/test-results/mcp"
+        "e2e/test-results/mcp"
       ]
     }
   }

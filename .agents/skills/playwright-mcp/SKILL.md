@@ -1,11 +1,11 @@
 ---
 name: playwright-mcp
-description: Drive QArefully storefront through project Playwright MCP server. Use for local browser QA, UI verification, exploratory testing, reproducing frontend bugs, checking console or network failures, capturing screenshots, and turning verified browser flows into apps/e2e Playwright tests.
+description: Drive QArefully storefront through project Playwright MCP server. Use for local browser QA, UI verification, exploratory testing, reproducing frontend bugs, checking console or network failures, capturing screenshots, and turning verified browser flows into e2e Playwright tests.
 ---
 
 # Playwright MCP
 
-Use configured `playwright` MCP server against local React storefront. Prefer accessibility snapshots and semantic elements. Keep repeatable coverage in `apps/e2e`.
+Use configured `playwright` MCP server against local React storefront. Prefer accessibility snapshots and semantic elements. Keep repeatable coverage in `e2e`.
 
 ## Preconditions
 
@@ -16,7 +16,7 @@ Use configured `playwright` MCP server against local React storefront. Prefer ac
 - Reuse existing app server when healthy. Otherwise run `npm run dev`; track any process started for the task and leave it running until the user closes it or explicitly instructs shutdown.
 - Avoid `npm run reset` unless user explicitly authorizes destructive reset.
 
-State-changing QA needing isolation -> set `SHOP_DB_PATH` to `apps/e2e/.data/mcp-shop.db` before `npm run dev`. Read-only QA -> normal seeded dev server acceptable.
+State-changing QA needing isolation -> set `SHOP_DB_PATH` to `e2e/.data/mcp-shop.db` before `npm run dev`. Read-only QA -> normal seeded dev server acceptable.
 
 ## Browser workflow
 
@@ -36,8 +36,8 @@ State-changing QA needing isolation -> set `SHOP_DB_PATH` to `apps/e2e/.data/mcp
 - API health: `http://127.0.0.1:3001/health`
 - Seeded customer: `alice@example.com` / `Password123!` / country `UK`
 - Route map: `apps/web/src/App.tsx`
-- Existing browser patterns: `apps/e2e/pages`, `apps/e2e/fixtures`, `apps/e2e/tests`
-- MCP artifacts: `apps/e2e/test-results/mcp`
+- Existing browser patterns: `e2e/pages`, `e2e/fixtures`, `e2e/tests`
+- MCP artifacts: `e2e/test-results/mcp`
 - Automated E2E command: `npm run test:e2e`
 - Headed automated E2E command: `npm run test:e2e:headed`
 
@@ -53,7 +53,7 @@ State-changing QA needing isolation -> set `SHOP_DB_PATH` to `apps/e2e/.data/mcp
 
 ## Convert findings into tests
 
-Browser discovery -> smallest stable reproduction -> semantic locators -> Page Object action -> assertion in `apps/e2e/tests`.
+Browser discovery -> smallest stable reproduction -> semantic locators -> Page Object action -> assertion in `e2e/tests`.
 
 Match existing conventions:
 
