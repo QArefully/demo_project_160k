@@ -32,7 +32,6 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.18.0",
-    "@playwright/mcp": "0.0.79",
     "concurrently": "^10.0.3",
     "eslint": "^9.18.0",
     "prettier": "^3.4.0",
