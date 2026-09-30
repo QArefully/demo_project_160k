@@ -10,7 +10,7 @@ Use configured `playwright` MCP server against local React storefront. Prefer ac
 ## Preconditions
 
 - Work from repository root with Node 22.
-- Confirm `playwright` MCP tools available. Missing tools after config change -> restart Codex host.
+- Confirm `playwright` MCP tools available. 
 - Use loopback HTTP only: `http://127.0.0.1:5173`. Never use `file://`.
 - Check `http://127.0.0.1:3001/health` before starting app.
 - Reuse existing app server when healthy. Otherwise run `npm run dev`; track any process started for the task and leave it running until the user closes it or explicitly instructs shutdown.
