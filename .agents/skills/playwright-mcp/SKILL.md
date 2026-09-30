@@ -20,15 +20,12 @@ State-changing QA needing isolation -> set `SHOP_DB_PATH` to `e2e/.data/mcp-shop
 
 ## Browser workflow
 
-1. Navigate with `browser_navigate`.
-2. Read page with `browser_snapshot` before interaction.
-3. Target snapshot refs, roles, labels, and visible names. Avoid coordinates.
-4. Interact with narrow tools such as `browser_click`, `browser_type`, or `browser_fill_form`.
-5. Snapshot again after navigation or meaningful state change. Never reuse stale refs.
-6. Inspect `browser_console_messages` and `browser_network_requests` when behavior fails.
-7. Use `browser_take_screenshot` only for layout, styling, clipping, or visual evidence.
-8. Verify outcome from user-visible state plus URL, console, and relevant requests.
-9. Close browser context. Leave the app server running; stop it only when the user closes it or explicitly instructs shutdown.
+- Target snapshot refs, roles, and visible text; avoid coordinates or selector guessing.
+- Re-snapshot after navigation or DOM changes; never reuse stale refs.
+- On failure, inspect console messages and network requests.
+- Take screenshots only for visual or layout verification.
+- Verify outcome from visible UI state, URL, console, and network.
+- Close browser context; leave app server running.
 
 ## Project facts
 
@@ -50,15 +47,3 @@ State-changing QA needing isolation -> set `SHOP_DB_PATH` to `e2e/.data/mcp-shop
 - Preserve commerce rules: country identity, GBP authority, server-owned checkout quote, and local simulated payments.
 - Use seeded identities for read-only journeys. Create task-owned data before state-changing automated coverage.
 - Do not mutate production or external systems; project is local-only.
-
-## Convert findings into tests
-
-Browser discovery -> smallest stable reproduction -> semantic locators -> Page Object action -> assertion in `e2e/tests`.
-
-Match existing conventions:
-
-- One worker because local app shares seeded SQLite state.
-- Reuse fixtures and Page Objects.
-- Keep test journeys business-readable.
-- Run focused spec first, then `npm run test:e2e`.
-- Report tested flow, result, console/network errors, and artifact paths.
