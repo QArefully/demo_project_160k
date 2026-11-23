@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const e2eDirectory = path.dirname(fileURLToPath(import.meta.url));
-const repositoryRoot = path.resolve(e2eDirectory, '../..');
+const repositoryRoot = path.resolve(e2eDirectory, '..');
 const externalBaseUrl = process.env.E2E_BASE_URL;
 const testDatabasePath = path.join(e2eDirectory, '.data', 'shop.db');
 
