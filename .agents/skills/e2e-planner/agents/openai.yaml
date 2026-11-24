@@ -1,0 +1,4 @@
+interface:
+  display_name: 'E2E Planner'
+  short_description: 'Plan focused Playwright E2E implementation'
+  default_prompt: 'Use $e2e-planner to create an implementation-ready plan for the requested end-to-end test coverage.'
