@@ -1,14 +1,14 @@
 ---
 name: e2e-planner
-description: Plan Playwright E2E implementation for a feature, Jira ticket, route, or UI change. Use when the user wants an implementation-ready E2E plan, main user-path coverage, existing unit/integration coverage audited, and live UI locators verified.
+description: Plan Playwright E2E implementation for a feature, Jira ticket, route, or UI change. Use when the user wants an implementation-ready E2E plan, a human-oriented planning brief, existing unit/integration coverage audited, and live UI locators verified.
 disable-model-invocation: true
 ---
 
 # E2E Planner
 
-Goal: produce the smallest Playwright plan another agent can implement without rediscovering required edits.
+Goal: produce the smallest Playwright plan another agent can implement without rediscovering required edits, plus a concise human-readable summary of coverage and planning context.
 
-The output is a plan, not test implementation.
+The output is a plan and supporting brief, not test implementation. `plan.md` remains the primary artifact for the implementation agent; `planning-brief.md` is optional reading for a human.
 
 ## 1. Frame the work
 
@@ -27,6 +27,7 @@ Create these artifacts there without overwriting unrelated content:
 - `ui-scout-report.md`
 - `plan-review.md`
 - `plan.md`
+- `planning-brief.md`
 
 Completion criterion: scope and output folder are unambiguous.
 
@@ -66,7 +67,7 @@ Set `model` to `mai-code-2-flash`.
 
 Completion criterion: the two reports preserve the evidence and behavior details that do not belong in `plan.md`.
 
-## 3. Draft the implementation plan
+## 3. Draft the implementation plan and human brief
 
 Verify implementation-relevant report claims against cited source, then write `plan.md` in this shape:
 
@@ -107,13 +108,19 @@ Resolve blocking questions before finalizing. Use one test for each distinct mai
 
 Completion criterion: every `plan.md` bullet maps to a concrete edit, behavior, invariant, or validation action.
 
+After finalizing `plan.md`, create a short `planning-brief.md` by condensing what the scouts already reported. Reuse the code scout's test-coverage and gap findings rather than repeating its audit. Include only a short summary of the proposed journey, existing unit/integration/E2E coverage, intentional lower-layer-only gaps, material problems or trade-offs, and unresolved human decisions. Cite relevant files when useful, but leave implementation steps and commands in `plan.md`. Say `None` when there are no material gaps or questions.
+
+Completion criterion: the brief is brief, adds useful human context, and does not duplicate or compete with `plan.md`.
+
 ## 4. Review the draft
 
-Launch one `rubber-duck` subagent with both scout reports and `plan.md`. Require only high- and medium-severity findings, each with a concrete fix. Check:
+Launch one `rubber-duck` subagent with both scout reports, `plan.md`, and `planning-brief.md`. Require only high- and medium-severity findings, each with a concrete fix. Check:
 
 - journey logic, sequencing, setup, cleanup, locators, assertions, and validation;
 - narrow protection of main outcomes without edge-case padding;
 - every `plan.md` statement being necessary to implement, run, or validate the change;
+- material coverage gaps and questions not being omitted from `planning-brief.md`;
+- a clear separation between the implementation handoff in `plan.md` and supporting context in `planning-brief.md`;
 - exclusion of lineage, coverage, process, and review material from `plan.md`.
 
 Write:
@@ -133,8 +140,8 @@ Completion criterion: all findings are actionable and no lower-severity comments
 
 ## 5. Finalize the handoff
 
-Address every finding or stop for a required product decision. Keep corrections in `plan-review.md`; keep `plan.md` within the minimal template.
+Address every finding or stop for a required product decision. Keep corrections in `plan-review.md`; keep `plan.md` within the minimal template; keep supporting human context concise in `planning-brief.md`.
 
-In the assistant response, list the final plan, both scout reports, review report, included journeys, and intentional lower-layer-only gaps. Keep that handoff out of `plan.md`.
+In the assistant response, list the final plan, human planning brief, both scout reports, review report, included journeys, and intentional lower-layer-only gaps. Keep that handoff out of `plan.md`.
 
-Completion criterion: `plan.md` follows the actual UI, names only implementation-relevant changes, contains no evidence or planning narration, and has passed high/medium review.
+Completion criterion: `plan.md` follows the actual UI, names only implementation-relevant changes, remains the primary handoff, and has passed high/medium review. `planning-brief.md` concisely preserves material coverage context and questions.
