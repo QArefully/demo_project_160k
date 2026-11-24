@@ -1,0 +1,4 @@
+interface:
+  display_name: 'E2E Implement'
+  short_description: 'Implement and run Playwright E2E plans'
+  default_prompt: 'Use $e2e-implement to implement the supplied E2E plan, run focused tests, and stop at green or a documented blocker.'

@@ -95,6 +95,14 @@ Verify implementation-relevant report claims against cited source, then write `p
 
 Keep only statements that change an implementation decision, test behavior, setup, or validation action. Put evidence and rationale in scout reports and review findings in `plan-review.md`.
 
+Make the plan readable by identifying:
+
+- the stable scenario data and expected outcomes that the test should reuse;
+- behavior or assertions shared across multiple states, when a small helper would clarify the journey;
+- the narrow reusable Page Object behavior needed by the test, distinct from test-specific expectations.
+
+Prefer a plan that keeps the journey direct: one visible action and its assertions at a time, with edge coverage left at lower test layers unless it serves the main outcome.
+
 `plan.md` excludes:
 
 - production-lineage and coverage-audit narration;
@@ -118,6 +126,7 @@ Launch one `rubber-duck` subagent with both scout reports, `plan.md`, and `plann
 
 - journey logic, sequencing, setup, cleanup, locators, assertions, and validation;
 - narrow protection of main outcomes without edge-case padding;
+- a direct, readable test structure with clear ownership between scenario data, shared helpers, and Page Objects;
 - every `plan.md` statement being necessary to implement, run, or validate the change;
 - material coverage gaps and questions not being omitted from `planning-brief.md`;
 - a clear separation between the implementation handoff in `plan.md` and supporting context in `planning-brief.md`;
