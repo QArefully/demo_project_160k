@@ -1,0 +1,639 @@
+{
+  "schemaVersion": 2,
+  "query": {
+    "targets": [
+      "apps\\web\\src\\features\\quickOrder\\QuickOrderPage.tsx"
+    ],
+    "terms": [
+      "quick order",
+      "quick-order"
+    ],
+    "normalizedTerms": [
+      "quickorder"
+    ],
+    "depth": 2,
+    "scope": "explicit"
+  },
+  "summary": {
+    "filesScanned": 1680,
+    "productionCandidates": 1,
+    "returnedSeeds": 1,
+    "returnedNodes": 20,
+    "returnedEdges": 38,
+    "returnedTests": 16,
+    "truncated": true
+  },
+  "seeds": [
+    {
+      "path": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+      "score": 100,
+      "source": "explicit",
+      "evidence": [
+        "explicit-target"
+      ],
+      "terms": []
+    }
+  ],
+  "lineage": {
+    "nodes": [
+      {
+        "path": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+        "role": "seed",
+        "depth": 0,
+        "score": 100
+      },
+      {
+        "path": "apps/web/src/components/ui/button.tsx",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/quickOrder/QuickOrderOutcomeList.tsx",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/quickOrder/quickOrderPresentation.ts",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/hooks/CartContext.tsx",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/i18n/LocaleContext.tsx",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "packages/localisation/src/messages/repeatBuying.ts",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/savedLists/savedListsPresentation.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/hooks/CountryContext.tsx",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/hooks/useCart.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/lib/utils.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "packages/contracts/src/quickOrder.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "packages/localisation/src/index.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/App.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/quickOrder/QuickOrderJourney.integration.test.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/quickOrder/QuickOrderPage.test.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/customBlend/CustomBlendReachability.integration.test.tsx",
+        "role": "caller",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/features/help/HelpJourney.integration.test.tsx",
+        "role": "caller",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/features/notifications/AsyncComposition.integration.test.tsx",
+        "role": "caller",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/main.tsx",
+        "role": "caller",
+        "depth": 2,
+        "score": -2
+      }
+    ],
+    "edges": [
+      {
+        "from": "apps/web/src/App.tsx",
+        "to": "apps/web/src/features/quickOrder/QuickOrderPage.tsx"
+      },
+      {
+        "from": "apps/web/src/components/ui/button.tsx",
+        "to": "apps/web/src/lib/utils.ts"
+      },
+      {
+        "from": "apps/web/src/features/customBlend/CustomBlendReachability.integration.test.tsx",
+        "to": "apps/web/src/App.tsx"
+      },
+      {
+        "from": "apps/web/src/features/customBlend/CustomBlendReachability.integration.test.tsx",
+        "to": "apps/web/src/hooks/CartContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/help/HelpJourney.integration.test.tsx",
+        "to": "apps/web/src/App.tsx"
+      },
+      {
+        "from": "apps/web/src/features/notifications/AsyncComposition.integration.test.tsx",
+        "to": "apps/web/src/App.tsx"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderJourney.integration.test.tsx",
+        "to": "apps/web/src/features/quickOrder/QuickOrderPage.tsx"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderJourney.integration.test.tsx",
+        "to": "apps/web/src/hooks/CartContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderJourney.integration.test.tsx",
+        "to": "packages/contracts/src/quickOrder.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderOutcomeList.tsx",
+        "to": "apps/web/src/features/quickOrder/quickOrderPresentation.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderOutcomeList.tsx",
+        "to": "apps/web/src/i18n/LocaleContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderOutcomeList.tsx",
+        "to": "packages/contracts/src/quickOrder.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderOutcomeList.tsx",
+        "to": "packages/localisation/src/index.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderOutcomeList.tsx",
+        "to": "packages/localisation/src/messages/repeatBuying.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderPage.test.tsx",
+        "to": "apps/web/src/App.tsx"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderPage.test.tsx",
+        "to": "apps/web/src/features/quickOrder/QuickOrderPage.tsx"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderPage.test.tsx",
+        "to": "apps/web/src/features/quickOrder/quickOrderPresentation.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderPage.test.tsx",
+        "to": "apps/web/src/hooks/CartContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderPage.test.tsx",
+        "to": "packages/contracts/src/quickOrder.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+        "to": "apps/web/src/components/ui/button.tsx"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+        "to": "apps/web/src/features/quickOrder/QuickOrderOutcomeList.tsx"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+        "to": "apps/web/src/features/quickOrder/quickOrderPresentation.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+        "to": "apps/web/src/hooks/CartContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+        "to": "apps/web/src/i18n/LocaleContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+        "to": "packages/localisation/src/messages/repeatBuying.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/quickOrderPresentation.ts",
+        "to": "apps/web/src/features/savedLists/savedListsPresentation.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/quickOrderPresentation.ts",
+        "to": "packages/contracts/src/quickOrder.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/quickOrderPresentation.ts",
+        "to": "packages/localisation/src/index.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/quickOrderPresentation.ts",
+        "to": "packages/localisation/src/messages/repeatBuying.ts"
+      },
+      {
+        "from": "apps/web/src/features/savedLists/savedListsPresentation.ts",
+        "to": "packages/localisation/src/index.ts"
+      },
+      {
+        "from": "apps/web/src/features/savedLists/savedListsPresentation.ts",
+        "to": "packages/localisation/src/messages/repeatBuying.ts"
+      },
+      {
+        "from": "apps/web/src/hooks/CartContext.tsx",
+        "to": "apps/web/src/hooks/useCart.ts"
+      },
+      {
+        "from": "apps/web/src/hooks/useCart.ts",
+        "to": "apps/web/src/hooks/CountryContext.tsx"
+      },
+      {
+        "from": "apps/web/src/hooks/useCart.ts",
+        "to": "packages/contracts/src/quickOrder.ts"
+      },
+      {
+        "from": "apps/web/src/hooks/useCart.ts",
+        "to": "packages/localisation/src/index.ts"
+      },
+      {
+        "from": "apps/web/src/i18n/LocaleContext.tsx",
+        "to": "apps/web/src/hooks/CountryContext.tsx"
+      },
+      {
+        "from": "apps/web/src/i18n/LocaleContext.tsx",
+        "to": "packages/localisation/src/index.ts"
+      },
+      {
+        "from": "apps/web/src/main.tsx",
+        "to": "apps/web/src/App.tsx"
+      }
+    ]
+  },
+  "relatedTests": [
+    {
+      "path": "apps/web/src/features/quickOrder/QuickOrderJourney.integration.test.tsx",
+      "kind": "integration",
+      "score": 136,
+      "relevance": "strong",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+          "distance": 1,
+          "path": [
+            "apps/web/src/features/quickOrder/QuickOrderJourney.integration.test.tsx",
+            "apps/web/src/features/quickOrder/QuickOrderPage.tsx"
+          ]
+        },
+        {
+          "kind": "path",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/quickOrder/QuickOrderPage.test.tsx",
+      "kind": "unit",
+      "score": 136,
+      "relevance": "strong",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+          "distance": 1,
+          "path": [
+            "apps/web/src/features/quickOrder/QuickOrderPage.test.tsx",
+            "apps/web/src/features/quickOrder/QuickOrderPage.tsx"
+          ]
+        },
+        {
+          "kind": "path",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/customBlend/CustomBlendReachability.integration.test.tsx",
+      "kind": "integration",
+      "score": 70,
+      "relevance": "strong",
+      "matchedTerms": [],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+          "distance": 2,
+          "path": [
+            "apps/web/src/features/customBlend/CustomBlendReachability.integration.test.tsx",
+            "apps/web/src/App.tsx",
+            "apps/web/src/features/quickOrder/QuickOrderPage.tsx"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/help/HelpJourney.integration.test.tsx",
+      "kind": "integration",
+      "score": 70,
+      "relevance": "strong",
+      "matchedTerms": [],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+          "distance": 2,
+          "path": [
+            "apps/web/src/features/help/HelpJourney.integration.test.tsx",
+            "apps/web/src/App.tsx",
+            "apps/web/src/features/quickOrder/QuickOrderPage.tsx"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/notifications/AsyncComposition.integration.test.tsx",
+      "kind": "integration",
+      "score": 70,
+      "relevance": "strong",
+      "matchedTerms": [],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/quickOrder/QuickOrderPage.tsx",
+          "distance": 2,
+          "path": [
+            "apps/web/src/features/notifications/AsyncComposition.integration.test.tsx",
+            "apps/web/src/App.tsx",
+            "apps/web/src/features/quickOrder/QuickOrderPage.tsx"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/api/test/quickOrder/quickOrderRoutes.integration.test.ts",
+      "kind": "integration",
+      "score": 36,
+      "relevance": "medium",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "path",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/api/dist/features/quickOrder/quickOrderRules.test.js",
+      "kind": "unit",
+      "score": 36,
+      "relevance": "medium",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "path",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/api/src/features/quickOrder/quickOrderRules.test.ts",
+      "kind": "unit",
+      "score": 36,
+      "relevance": "medium",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "path",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/api/quickOrder.test.ts",
+      "kind": "unit",
+      "score": 36,
+      "relevance": "medium",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "path",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/quickOrder/QuickOrderOutcomeList.test.tsx",
+      "kind": "unit",
+      "score": 36,
+      "relevance": "medium",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "path",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/quickOrder/quickOrderPresentation.test.ts",
+      "kind": "unit",
+      "score": 36,
+      "relevance": "medium",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "path",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "packages/contracts/test/quickOrder-contracts.test.ts",
+      "kind": "unit",
+      "score": 36,
+      "relevance": "medium",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "path",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/api/test/cart/cartCountryBlocking.integration.test.ts",
+      "kind": "integration",
+      "score": 10,
+      "relevance": "weak",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "body",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/api/test/catalog/countryAvailability.integration.test.ts",
+      "kind": "integration",
+      "score": 10,
+      "relevance": "weak",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "body",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/catalog/CatalogProductJourney.integration.test.tsx",
+      "kind": "integration",
+      "score": 10,
+      "relevance": "weak",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "body",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/api/dist/features/audit/auditEvent.test.js",
+      "kind": "unit",
+      "score": 10,
+      "relevance": "weak",
+      "matchedTerms": [
+        "quickorder"
+      ],
+      "evidence": [
+        {
+          "kind": "body",
+          "terms": [
+            "quickorder"
+          ]
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "zeroHitTerms": [],
+    "unresolvedTargets": [],
+    "unresolvedImports": [
+      {
+        "source": "apps/api/dist/routes/favourites.js",
+        "specifier": "@shop/contracts/favourites"
+      },
+      {
+        "source": "apps/web/src/i18n/translationSurface.test.ts",
+        "specifier": "../../../../scripts/check-localisation-core.mjs"
+      },
+      {
+        "source": "apps/web/src/main.tsx",
+        "specifier": "./index.css"
+      }
+    ],
+    "parseFailures": [],
+    "truncation": [
+      {
+        "collection": "relatedTests",
+        "returned": 16,
+        "omitted": 3
+      }
+    ]
+  }
+}
