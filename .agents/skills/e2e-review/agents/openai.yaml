@@ -1,0 +1,3 @@
+interface:
+  display_name: "E2E Review"
+  short_description: "Review Playwright E2E implementation"
