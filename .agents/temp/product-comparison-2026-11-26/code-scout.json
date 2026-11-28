@@ -1,0 +1,1259 @@
+{
+  "schemaVersion": 2,
+  "query": {
+    "targets": [
+      "apps\\web\\src\\features\\comparison"
+    ],
+    "terms": [
+      "compare",
+      "comparison"
+    ],
+    "normalizedTerms": [
+      "compare",
+      "comparison"
+    ],
+    "depth": 2,
+    "scope": "directory"
+  },
+  "summary": {
+    "filesScanned": 1683,
+    "productionCandidates": 7,
+    "returnedSeeds": 7,
+    "returnedNodes": 46,
+    "returnedEdges": 105,
+    "returnedTests": 16,
+    "truncated": true
+  },
+  "seeds": [
+    {
+      "path": "apps/web/src/features/comparison/CompareProductButton.tsx",
+      "score": 30,
+      "source": "term",
+      "evidence": [
+        "path",
+        "body"
+      ],
+      "terms": [
+        "compare",
+        "comparison"
+      ]
+    },
+    {
+      "path": "apps/web/src/features/comparison/ComparisonMatrix.tsx",
+      "score": 30,
+      "source": "term",
+      "evidence": [
+        "body",
+        "path"
+      ],
+      "terms": [
+        "compare",
+        "comparison"
+      ]
+    },
+    {
+      "path": "apps/web/src/features/comparison/comparisonSelection.ts",
+      "score": 30,
+      "source": "term",
+      "evidence": [
+        "body",
+        "path"
+      ],
+      "terms": [
+        "compare",
+        "comparison"
+      ]
+    },
+    {
+      "path": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx",
+      "score": 30,
+      "source": "term",
+      "evidence": [
+        "body",
+        "path"
+      ],
+      "terms": [
+        "compare",
+        "comparison"
+      ]
+    },
+    {
+      "path": "apps/web/src/features/comparison/ComparisonTray.tsx",
+      "score": 30,
+      "source": "term",
+      "evidence": [
+        "body",
+        "path"
+      ],
+      "terms": [
+        "compare",
+        "comparison"
+      ]
+    },
+    {
+      "path": "apps/web/src/features/comparison/ComparisonPage.tsx",
+      "score": 29,
+      "source": "term",
+      "evidence": [
+        "path",
+        "body"
+      ],
+      "terms": [
+        "comparison"
+      ]
+    },
+    {
+      "path": "apps/web/src/features/comparison/comparisonStorage.ts",
+      "score": 29,
+      "source": "term",
+      "evidence": [
+        "path",
+        "body"
+      ],
+      "terms": [
+        "comparison"
+      ]
+    }
+  ],
+  "lineage": {
+    "nodes": [
+      {
+        "path": "apps/web/src/features/comparison/CompareProductButton.tsx",
+        "role": "seed",
+        "depth": 0,
+        "score": 30
+      },
+      {
+        "path": "apps/web/src/features/comparison/ComparisonMatrix.tsx",
+        "role": "seed",
+        "depth": 0,
+        "score": 30
+      },
+      {
+        "path": "apps/web/src/features/comparison/comparisonSelection.ts",
+        "role": "seed",
+        "depth": 0,
+        "score": 30
+      },
+      {
+        "path": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx",
+        "role": "seed",
+        "depth": 0,
+        "score": 30
+      },
+      {
+        "path": "apps/web/src/features/comparison/ComparisonTray.tsx",
+        "role": "seed",
+        "depth": 0,
+        "score": 30
+      },
+      {
+        "path": "apps/web/src/features/comparison/ComparisonPage.tsx",
+        "role": "seed",
+        "depth": 0,
+        "score": 29
+      },
+      {
+        "path": "apps/web/src/features/comparison/comparisonStorage.ts",
+        "role": "seed",
+        "depth": 0,
+        "score": 29
+      },
+      {
+        "path": "apps/web/src/api/products.ts",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/components/ProductMedia.tsx",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/components/ui/button.tsx",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/hooks/CountryContext.tsx",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/i18n/LocaleContext.tsx",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "packages/contracts/src/products.ts",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "packages/localisation/src/messages/discovery.ts",
+        "role": "dependency",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/api/client.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/catalogQuery.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/components/packaging/catalogPackagingPalettes.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/components/packaging/PackagingArtwork.tsx",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/components/packaging/packagingSpec.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/lib/utils.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "packages/contracts/src/common.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "packages/contracts/src/country.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "packages/contracts/src/countryProfiles/index.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "packages/localisation/src/index.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "packages/localisation/src/messages/defineMessages.ts",
+        "role": "dependency",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/App.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/components/Layout.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/components/ProductCard.test.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/backInStock/BackInStockJourney.integration.test.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/catalog/CatalogPage.test.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/catalog/CatalogPage.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/catalog/CatalogProductJourney.integration.test.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/catalog/CatalogStaleCategory.integration.test.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/comparison/CompareProductButton.test.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/comparison/ComparisonMatrix.test.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/comparison/ComparisonPage.test.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/comparison/comparisonSelection.test.ts",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/comparison/ComparisonSelectionContext.test.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/comparison/comparisonStorage.test.ts",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/comparison/ComparisonTray.test.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/product/ProductPurchasePanel.tsx",
+        "role": "caller",
+        "depth": 1,
+        "score": -1
+      },
+      {
+        "path": "apps/web/src/features/customBlend/CustomBlendReachability.integration.test.tsx",
+        "role": "caller",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/features/help/HelpJourney.integration.test.tsx",
+        "role": "caller",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/features/notifications/AsyncComposition.integration.test.tsx",
+        "role": "caller",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/features/quickOrder/QuickOrderPage.test.tsx",
+        "role": "caller",
+        "depth": 2,
+        "score": -2
+      },
+      {
+        "path": "apps/web/src/main.tsx",
+        "role": "caller",
+        "depth": 2,
+        "score": -2
+      }
+    ],
+    "edges": [
+      {
+        "from": "apps/web/src/api/client.ts",
+        "to": "packages/contracts/src/common.ts"
+      },
+      {
+        "from": "apps/web/src/api/client.ts",
+        "to": "packages/contracts/src/country.ts"
+      },
+      {
+        "from": "apps/web/src/api/products.ts",
+        "to": "apps/web/src/api/client.ts"
+      },
+      {
+        "from": "apps/web/src/api/products.ts",
+        "to": "apps/web/src/catalogQuery.ts"
+      },
+      {
+        "from": "apps/web/src/api/products.ts",
+        "to": "packages/contracts/src/common.ts"
+      },
+      {
+        "from": "apps/web/src/api/products.ts",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/App.tsx",
+        "to": "apps/web/src/components/Layout.tsx"
+      },
+      {
+        "from": "apps/web/src/App.tsx",
+        "to": "apps/web/src/features/catalog/CatalogPage.tsx"
+      },
+      {
+        "from": "apps/web/src/App.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonPage.tsx"
+      },
+      {
+        "from": "apps/web/src/catalogQuery.ts",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/components/Layout.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/components/Layout.tsx",
+        "to": "apps/web/src/hooks/CountryContext.tsx"
+      },
+      {
+        "from": "apps/web/src/components/Layout.tsx",
+        "to": "apps/web/src/i18n/LocaleContext.tsx"
+      },
+      {
+        "from": "apps/web/src/components/packaging/catalogPackagingPalettes.ts",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/components/packaging/PackagingArtwork.tsx",
+        "to": "apps/web/src/components/packaging/packagingSpec.ts"
+      },
+      {
+        "from": "apps/web/src/components/packaging/packagingSpec.ts",
+        "to": "apps/web/src/components/packaging/catalogPackagingPalettes.ts"
+      },
+      {
+        "from": "apps/web/src/components/packaging/packagingSpec.ts",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/components/ProductCard.test.tsx",
+        "to": "apps/web/src/features/comparison/CompareProductButton.tsx"
+      },
+      {
+        "from": "apps/web/src/components/ProductCard.test.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/components/ProductCard.test.tsx",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/components/ProductMedia.tsx",
+        "to": "apps/web/src/components/packaging/catalogPackagingPalettes.ts"
+      },
+      {
+        "from": "apps/web/src/components/ProductMedia.tsx",
+        "to": "apps/web/src/components/packaging/PackagingArtwork.tsx"
+      },
+      {
+        "from": "apps/web/src/components/ProductMedia.tsx",
+        "to": "apps/web/src/components/packaging/packagingSpec.ts"
+      },
+      {
+        "from": "apps/web/src/components/ProductMedia.tsx",
+        "to": "apps/web/src/i18n/LocaleContext.tsx"
+      },
+      {
+        "from": "apps/web/src/components/ProductMedia.tsx",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/components/ProductMedia.tsx",
+        "to": "packages/localisation/src/messages/discovery.ts"
+      },
+      {
+        "from": "apps/web/src/components/ui/button.tsx",
+        "to": "apps/web/src/lib/utils.ts"
+      },
+      {
+        "from": "apps/web/src/features/backInStock/BackInStockJourney.integration.test.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/backInStock/BackInStockJourney.integration.test.tsx",
+        "to": "apps/web/src/features/product/ProductPurchasePanel.tsx"
+      },
+      {
+        "from": "apps/web/src/features/backInStock/BackInStockJourney.integration.test.tsx",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogPage.test.tsx",
+        "to": "apps/web/src/features/catalog/CatalogPage.tsx"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogPage.test.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogPage.test.tsx",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogPage.tsx",
+        "to": "apps/web/src/components/ui/button.tsx"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogPage.tsx",
+        "to": "apps/web/src/features/comparison/CompareProductButton.tsx"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogPage.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonTray.tsx"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogPage.tsx",
+        "to": "apps/web/src/i18n/LocaleContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogPage.tsx",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogPage.tsx",
+        "to": "packages/localisation/src/messages/discovery.ts"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogProductJourney.integration.test.tsx",
+        "to": "apps/web/src/api/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogProductJourney.integration.test.tsx",
+        "to": "apps/web/src/features/catalog/CatalogPage.tsx"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogProductJourney.integration.test.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogProductJourney.integration.test.tsx",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogStaleCategory.integration.test.tsx",
+        "to": "apps/web/src/api/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogStaleCategory.integration.test.tsx",
+        "to": "apps/web/src/features/catalog/CatalogPage.tsx"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogStaleCategory.integration.test.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/catalog/CatalogStaleCategory.integration.test.tsx",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/CompareProductButton.test.tsx",
+        "to": "apps/web/src/features/comparison/CompareProductButton.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/CompareProductButton.test.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/CompareProductButton.tsx",
+        "to": "apps/web/src/components/ui/button.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/CompareProductButton.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/CompareProductButton.tsx",
+        "to": "apps/web/src/i18n/LocaleContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/CompareProductButton.tsx",
+        "to": "packages/localisation/src/messages/discovery.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonMatrix.test.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonMatrix.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonMatrix.test.tsx",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonMatrix.tsx",
+        "to": "apps/web/src/components/ProductMedia.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonMatrix.tsx",
+        "to": "apps/web/src/i18n/LocaleContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonMatrix.tsx",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonMatrix.tsx",
+        "to": "packages/localisation/src/messages/discovery.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonPage.test.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonPage.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonPage.test.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonPage.test.tsx",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonPage.tsx",
+        "to": "apps/web/src/api/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonPage.tsx",
+        "to": "apps/web/src/components/ui/button.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonPage.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonMatrix.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonPage.tsx",
+        "to": "apps/web/src/features/comparison/comparisonSelection.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonPage.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonPage.tsx",
+        "to": "apps/web/src/hooks/CountryContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonPage.tsx",
+        "to": "apps/web/src/i18n/LocaleContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonPage.tsx",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonPage.tsx",
+        "to": "packages/localisation/src/messages/discovery.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/comparisonSelection.test.ts",
+        "to": "apps/web/src/features/comparison/comparisonSelection.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonSelectionContext.test.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonSelectionContext.test.tsx",
+        "to": "apps/web/src/features/comparison/comparisonStorage.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx",
+        "to": "apps/web/src/features/comparison/comparisonSelection.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx",
+        "to": "apps/web/src/features/comparison/comparisonStorage.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/comparisonStorage.test.ts",
+        "to": "apps/web/src/features/comparison/comparisonStorage.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/comparisonStorage.ts",
+        "to": "apps/web/src/features/comparison/comparisonSelection.ts"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonTray.test.tsx",
+        "to": "apps/web/src/features/comparison/CompareProductButton.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonTray.test.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonTray.test.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonTray.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonTray.tsx",
+        "to": "apps/web/src/components/ui/button.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonTray.tsx",
+        "to": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonTray.tsx",
+        "to": "apps/web/src/i18n/LocaleContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/comparison/ComparisonTray.tsx",
+        "to": "packages/localisation/src/messages/discovery.ts"
+      },
+      {
+        "from": "apps/web/src/features/customBlend/CustomBlendReachability.integration.test.tsx",
+        "to": "apps/web/src/App.tsx"
+      },
+      {
+        "from": "apps/web/src/features/help/HelpJourney.integration.test.tsx",
+        "to": "apps/web/src/App.tsx"
+      },
+      {
+        "from": "apps/web/src/features/notifications/AsyncComposition.integration.test.tsx",
+        "to": "apps/web/src/App.tsx"
+      },
+      {
+        "from": "apps/web/src/features/product/ProductPurchasePanel.tsx",
+        "to": "apps/web/src/components/ui/button.tsx"
+      },
+      {
+        "from": "apps/web/src/features/product/ProductPurchasePanel.tsx",
+        "to": "apps/web/src/features/comparison/CompareProductButton.tsx"
+      },
+      {
+        "from": "apps/web/src/features/product/ProductPurchasePanel.tsx",
+        "to": "apps/web/src/i18n/LocaleContext.tsx"
+      },
+      {
+        "from": "apps/web/src/features/product/ProductPurchasePanel.tsx",
+        "to": "packages/contracts/src/products.ts"
+      },
+      {
+        "from": "apps/web/src/features/quickOrder/QuickOrderPage.test.tsx",
+        "to": "apps/web/src/App.tsx"
+      },
+      {
+        "from": "apps/web/src/hooks/CountryContext.tsx",
+        "to": "apps/web/src/api/client.ts"
+      },
+      {
+        "from": "apps/web/src/hooks/CountryContext.tsx",
+        "to": "packages/contracts/src/country.ts"
+      },
+      {
+        "from": "apps/web/src/i18n/LocaleContext.tsx",
+        "to": "apps/web/src/hooks/CountryContext.tsx"
+      },
+      {
+        "from": "apps/web/src/i18n/LocaleContext.tsx",
+        "to": "packages/contracts/src/country.ts"
+      },
+      {
+        "from": "apps/web/src/i18n/LocaleContext.tsx",
+        "to": "packages/contracts/src/countryProfiles/index.ts"
+      },
+      {
+        "from": "apps/web/src/i18n/LocaleContext.tsx",
+        "to": "packages/localisation/src/index.ts"
+      },
+      {
+        "from": "apps/web/src/main.tsx",
+        "to": "apps/web/src/App.tsx"
+      },
+      {
+        "from": "packages/contracts/src/countryProfiles/index.ts",
+        "to": "packages/contracts/src/country.ts"
+      },
+      {
+        "from": "packages/contracts/src/products.ts",
+        "to": "packages/contracts/src/common.ts"
+      },
+      {
+        "from": "packages/localisation/src/index.ts",
+        "to": "packages/localisation/src/messages/defineMessages.ts"
+      },
+      {
+        "from": "packages/localisation/src/messages/defineMessages.ts",
+        "to": "packages/contracts/src/country.ts"
+      },
+      {
+        "from": "packages/localisation/src/messages/discovery.ts",
+        "to": "packages/localisation/src/messages/defineMessages.ts"
+      }
+    ]
+  },
+  "relatedTests": [
+    {
+      "path": "apps/web/src/features/comparison/ComparisonPage.test.tsx",
+      "kind": "unit",
+      "score": 146,
+      "relevance": "strong",
+      "matchedTerms": [
+        "compare",
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/ComparisonPage.tsx",
+          "distance": 1,
+          "path": [
+            "apps/web/src/features/comparison/ComparisonPage.test.tsx",
+            "apps/web/src/features/comparison/ComparisonPage.tsx"
+          ]
+        },
+        {
+          "kind": "path",
+          "terms": [
+            "comparison"
+          ]
+        },
+        {
+          "kind": "body",
+          "terms": [
+            "compare"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/comparison/comparisonSelection.test.ts",
+      "kind": "unit",
+      "score": 146,
+      "relevance": "strong",
+      "matchedTerms": [
+        "compare",
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/comparisonSelection.ts",
+          "distance": 1,
+          "path": [
+            "apps/web/src/features/comparison/comparisonSelection.test.ts",
+            "apps/web/src/features/comparison/comparisonSelection.ts"
+          ]
+        },
+        {
+          "kind": "path",
+          "terms": [
+            "comparison"
+          ]
+        },
+        {
+          "kind": "body",
+          "terms": [
+            "compare"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/comparison/ComparisonTray.test.tsx",
+      "kind": "unit",
+      "score": 146,
+      "relevance": "strong",
+      "matchedTerms": [
+        "compare",
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/CompareProductButton.tsx",
+          "distance": 1,
+          "path": [
+            "apps/web/src/features/comparison/ComparisonTray.test.tsx",
+            "apps/web/src/features/comparison/CompareProductButton.tsx"
+          ]
+        },
+        {
+          "kind": "path",
+          "terms": [
+            "comparison"
+          ]
+        },
+        {
+          "kind": "body",
+          "terms": [
+            "compare"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/comparison/CompareProductButton.test.tsx",
+      "kind": "unit",
+      "score": 137,
+      "relevance": "strong",
+      "matchedTerms": [
+        "compare",
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/CompareProductButton.tsx",
+          "distance": 1,
+          "path": [
+            "apps/web/src/features/comparison/CompareProductButton.test.tsx",
+            "apps/web/src/features/comparison/CompareProductButton.tsx"
+          ]
+        },
+        {
+          "kind": "path",
+          "terms": [
+            "compare",
+            "comparison"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/comparison/ComparisonMatrix.test.tsx",
+      "kind": "unit",
+      "score": 136,
+      "relevance": "strong",
+      "matchedTerms": [
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/ComparisonMatrix.tsx",
+          "distance": 1,
+          "path": [
+            "apps/web/src/features/comparison/ComparisonMatrix.test.tsx",
+            "apps/web/src/features/comparison/ComparisonMatrix.tsx"
+          ]
+        },
+        {
+          "kind": "path",
+          "terms": [
+            "comparison"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/comparison/ComparisonSelectionContext.test.tsx",
+      "kind": "unit",
+      "score": 136,
+      "relevance": "strong",
+      "matchedTerms": [
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx",
+          "distance": 1,
+          "path": [
+            "apps/web/src/features/comparison/ComparisonSelectionContext.test.tsx",
+            "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+          ]
+        },
+        {
+          "kind": "path",
+          "terms": [
+            "comparison"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/comparison/comparisonStorage.test.ts",
+      "kind": "unit",
+      "score": 136,
+      "relevance": "strong",
+      "matchedTerms": [
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/comparisonStorage.ts",
+          "distance": 1,
+          "path": [
+            "apps/web/src/features/comparison/comparisonStorage.test.ts",
+            "apps/web/src/features/comparison/comparisonStorage.ts"
+          ]
+        },
+        {
+          "kind": "path",
+          "terms": [
+            "comparison"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/components/ProductCard.test.tsx",
+      "kind": "unit",
+      "score": 120,
+      "relevance": "strong",
+      "matchedTerms": [
+        "compare",
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/CompareProductButton.tsx",
+          "distance": 1,
+          "path": [
+            "apps/web/src/components/ProductCard.test.tsx",
+            "apps/web/src/features/comparison/CompareProductButton.tsx"
+          ]
+        },
+        {
+          "kind": "body",
+          "terms": [
+            "compare",
+            "comparison"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/backInStock/BackInStockJourney.integration.test.tsx",
+      "kind": "integration",
+      "score": 110,
+      "relevance": "strong",
+      "matchedTerms": [
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx",
+          "distance": 1,
+          "path": [
+            "apps/web/src/features/backInStock/BackInStockJourney.integration.test.tsx",
+            "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+          ]
+        },
+        {
+          "kind": "body",
+          "terms": [
+            "comparison"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/catalog/CatalogProductJourney.integration.test.tsx",
+      "kind": "integration",
+      "score": 110,
+      "relevance": "strong",
+      "matchedTerms": [
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx",
+          "distance": 1,
+          "path": [
+            "apps/web/src/features/catalog/CatalogProductJourney.integration.test.tsx",
+            "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+          ]
+        },
+        {
+          "kind": "body",
+          "terms": [
+            "comparison"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/catalog/CatalogStaleCategory.integration.test.tsx",
+      "kind": "integration",
+      "score": 110,
+      "relevance": "strong",
+      "matchedTerms": [
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/ComparisonSelectionContext.tsx",
+          "distance": 1,
+          "path": [
+            "apps/web/src/features/catalog/CatalogStaleCategory.integration.test.tsx",
+            "apps/web/src/features/comparison/ComparisonSelectionContext.tsx"
+          ]
+        },
+        {
+          "kind": "body",
+          "terms": [
+            "comparison"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/customBlend/CustomBlendReachability.integration.test.tsx",
+      "kind": "integration",
+      "score": 70,
+      "relevance": "strong",
+      "matchedTerms": [],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/ComparisonPage.tsx",
+          "distance": 2,
+          "path": [
+            "apps/web/src/features/customBlend/CustomBlendReachability.integration.test.tsx",
+            "apps/web/src/App.tsx",
+            "apps/web/src/features/comparison/ComparisonPage.tsx"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/help/HelpJourney.integration.test.tsx",
+      "kind": "integration",
+      "score": 70,
+      "relevance": "strong",
+      "matchedTerms": [],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/ComparisonPage.tsx",
+          "distance": 2,
+          "path": [
+            "apps/web/src/features/help/HelpJourney.integration.test.tsx",
+            "apps/web/src/App.tsx",
+            "apps/web/src/features/comparison/ComparisonPage.tsx"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/web/src/features/notifications/AsyncComposition.integration.test.tsx",
+      "kind": "integration",
+      "score": 70,
+      "relevance": "strong",
+      "matchedTerms": [],
+      "evidence": [
+        {
+          "kind": "import",
+          "seed": "apps/web/src/features/comparison/ComparisonPage.tsx",
+          "distance": 2,
+          "path": [
+            "apps/web/src/features/notifications/AsyncComposition.integration.test.tsx",
+            "apps/web/src/App.tsx",
+            "apps/web/src/features/comparison/ComparisonPage.tsx"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/api/test/catalog/productComparison.integration.test.ts",
+      "kind": "integration",
+      "score": 46,
+      "relevance": "medium",
+      "matchedTerms": [
+        "compare",
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "path",
+          "terms": [
+            "comparison"
+          ]
+        },
+        {
+          "kind": "body",
+          "terms": [
+            "compare"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "apps/api/test/catalog/countryAvailability.integration.test.ts",
+      "kind": "integration",
+      "score": 20,
+      "relevance": "weak",
+      "matchedTerms": [
+        "compare",
+        "comparison"
+      ],
+      "evidence": [
+        {
+          "kind": "body",
+          "terms": [
+            "compare",
+            "comparison"
+          ]
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "zeroHitTerms": [],
+    "unresolvedTargets": [],
+    "unresolvedImports": [
+      {
+        "source": "apps/api/dist/routes/favourites.js",
+        "specifier": "@shop/contracts/favourites"
+      },
+      {
+        "source": "apps/web/src/i18n/translationSurface.test.ts",
+        "specifier": "../../../../scripts/check-localisation-core.mjs"
+      },
+      {
+        "source": "apps/web/src/main.tsx",
+        "specifier": "./index.css"
+      }
+    ],
+    "parseFailures": [],
+    "truncation": [
+      {
+        "collection": "relatedTests",
+        "returned": 16,
+        "omitted": 35
+      }
+    ]
+  }
+}

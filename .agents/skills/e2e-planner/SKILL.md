@@ -52,7 +52,7 @@ Use the default model.
    Prefer exact production files. For directory targets, repeat `--term`; the script ranks seeds instead of treating every file as a seed. Inspect the JSON diagnostics and treat scores as evidence, not proof.
 2. Verify the highest-ranked lineage, routes, contracts, state transitions, and success boundary against source.
 3. Audit strong and medium tests. Separate direct and indirect imports from path/body matches; identify gaps at the correct test layer.
-4. Inspect E2E specs, fixtures, and Page Objects for reusable patterns.
+4. Inspect E2E specs, fixtures, Page Objects, and helper utilities for reusable data-selection, action, and network-response patterns.
 5. Write `code-scout-report.md` with domain behavior, cited lineage, coverage, uncovered lower-layer gaps, and implementation constraints.
 
 ### UI scout
@@ -62,8 +62,10 @@ Set `model` to `mai-code-2-flash`.
 1. Invoke `$playwright-mcp`, then `$finding-locators`, and follow both skills.
 2. Exercise only the agreed main path with isolated state where possible.
 3. Re-snapshot after navigation and meaningful state changes.
-4. Reuse existing Page Objects and semantically validate unique locators.
-5. Write `ui-scout-report.md` with setup, ordered visible steps, verified locators/assertions, and relevant network, console, fixture, and cleanup observations. Separate facts from hypotheses.
+4. Identify qualifying items from data currently displayed by the application. Capture the visible evidence needed to drive and correlate later steps at runtime rather than binding the journey to environment-specific identities.
+5. Reuse existing Page Objects and semantically validate unique locators that select by the current UI state, list position, or captured runtime values.
+6. Observe relevant request and response data needed for portable correlation. Note which request action and response extraction would be reusable beyond the planned spec.
+7. Write `ui-scout-report.md` with setup, ordered visible steps, verified locators/assertions, and relevant network, console, fixture, and cleanup observations. Separate facts from hypotheses.
 
 Completion criterion: the two reports preserve the evidence and behavior details that do not belong in `plan.md`.
 
@@ -97,9 +99,20 @@ Keep only statements that change an implementation decision, test behavior, setu
 
 Make the plan readable by identifying:
 
-- the stable scenario data and expected outcomes that the test should reuse;
+- how the test discovers qualifying scenario data from the page or live API response at runtime, and which displayed values it captures for later correlation;
+- the portable invariants and expected outcomes to assert without relying on environment-specific item identities, names, IDs, ordering, content, or fixture rows;
+- the reusable Page Object or test helper needed for a network wait, request correlation, response parsing, and extraction when that mechanics is shared or obscures the journey; inline only genuinely single-purpose transport mechanics;
 - behavior or assertions shared across multiple states, when a small helper would clarify the journey;
 - the narrow reusable Page Object behavior needed by the test, distinct from test-specific expectations.
+
+Treat displayed UI data and live API responses as runtime inputs unless the target explicitly requires a dedicated, isolated fixture. A plan may constrain required properties such as availability or quantity, but it must select the qualifying item after observing the current environment. Derive later navigation, request matching, and response expectations from values captured during that run. Use order-independent assertions unless order is itself part of the observable contract.
+
+For network-dependent journeys, decide helper ownership in `Changes` before handoff:
+
+- put a response-waiting action with the Page Object method that triggers the UI action when the method can return the matched response and parsed typed result;
+- use a shared E2E helper or fixture when response correlation or parsing is reusable across unrelated journeys or Page Objects;
+- keep the user-visible action and contract assertions in the spec, while moving repeated wait, predicate, status, and parsing mechanics out of it when the extraction improves reuse or readability;
+- name the proposed helper's responsibility and consumers; do not add a helper solely to wrap one Playwright call.
 
 Prefer a plan that keeps the journey direct: one visible action and its assertions at a time, with edge coverage left at lower test layers unless it serves the main outcome.
 
@@ -127,6 +140,8 @@ Launch one `rubber-duck` subagent with both scout reports, `plan.md`, and `plann
 - journey logic, sequencing, setup, cleanup, locators, assertions, and validation;
 - narrow protection of main outcomes without edge-case padding;
 - a direct, readable test structure with clear ownership between scenario data, shared helpers, and Page Objects;
+- runtime discovery of scenario data and relational assertions that survive valid environment changes in identities, names, IDs, ordering, or content;
+- an explicit, justified helper decision for network waits, correlation, and response extraction, including shared reuse when the mechanics span tests or Page Objects;
 - every `plan.md` statement being necessary to implement, run, or validate the change;
 - material coverage gaps and questions not being omitted from `planning-brief.md`;
 - a clear separation between the implementation handoff in `plan.md` and supporting context in `planning-brief.md`;

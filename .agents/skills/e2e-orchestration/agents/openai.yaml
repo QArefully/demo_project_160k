@@ -1,0 +1,4 @@
+interface:
+  display_name: 'E2E Orchestration'
+  short_description: 'Plan, implement, review, and fix focused E2E coverage'
+  default_prompt: 'Use $e2e-orchestration for this Jira ID or test area.'
