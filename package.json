@@ -7,7 +7,8 @@
     "e2e"
   ],
   "scripts": {
-    "postinstall": "npm run build -w @shop/contracts && npm run build -w @shop/catalog && npm run build -w @shop/localisation",
+    "postinstall": "npm run build -w @shop/contracts && npm run build -w @shop/catalog && npm run build -w @shop/localisation && npm run link:skills",
+    "link:skills": "node scripts/link-agent-skills.mjs",
     "dev": "npm run seed && concurrently -n api,web -c blue,green --kill-others \"npm run dev -w @shop/api\" \"npm run dev -w @shop/web\"",
     "seed": "npm run seed -w @shop/api",
     "reset": "npm run reset -w @shop/api",
