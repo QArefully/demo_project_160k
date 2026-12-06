@@ -9,6 +9,7 @@ dist/
 .env
 .env.local
 .claude/settings.local.json
+.claude/skills
 nul
 __pycache__/
 e2e/playwright-report/*
